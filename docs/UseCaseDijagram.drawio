@@ -1,0 +1,123 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="IZElrrGS2ORHDaB7M-zB">
+    <mxGraphModel dx="1075" dy="795" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="900" width="750" x="210" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-3" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="95" y="720" as="sourcePoint" />
+            <mxPoint x="95" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-21" edge="1" parent="1" source="NuFMTQMUKBs4scs3vZmq-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" target="NuFMTQMUKBs4scs3vZmq-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-22" edge="1" parent="1" source="NuFMTQMUKBs4scs3vZmq-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" target="NuFMTQMUKBs4scs3vZmq-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Administrator" vertex="1">
+          <mxGeometry height="60" width="30" x="80" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-19" edge="1" parent="1" source="NuFMTQMUKBs4scs3vZmq-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" target="NuFMTQMUKBs4scs3vZmq-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-20" edge="1" parent="1" source="NuFMTQMUKBs4scs3vZmq-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" target="NuFMTQMUKBs4scs3vZmq-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-23" edge="1" parent="1" source="NuFMTQMUKBs4scs3vZmq-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" target="NuFMTQMUKBs4scs3vZmq-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-24" edge="1" parent="1" source="NuFMTQMUKBs4scs3vZmq-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="NuFMTQMUKBs4scs3vZmq-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-25" edge="1" parent="1" source="NuFMTQMUKBs4scs3vZmq-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="NuFMTQMUKBs4scs3vZmq-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-26" edge="1" parent="1" source="NuFMTQMUKBs4scs3vZmq-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="NuFMTQMUKBs4scs3vZmq-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-27" edge="1" parent="1" source="NuFMTQMUKBs4scs3vZmq-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="NuFMTQMUKBs4scs3vZmq-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Menadžer" vertex="1">
+          <mxGeometry height="60" width="30" x="80" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=14;" value="HausMajstor Desktop" vertex="1">
+          <mxGeometry height="30" width="155" x="507.5" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Prijavi se na sistem" vertex="1">
+          <mxGeometry height="60" width="170" x="300" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Pregledaj i pretraži zadatke" vertex="1">
+          <mxGeometry height="60" width="180" x="300" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-30" edge="1" parent="1" source="NuFMTQMUKBs4scs3vZmq-9" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=open;endFill=0;" target="NuFMTQMUKBs4scs3vZmq-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-31" connectable="0" parent="NuFMTQMUKBs4scs3vZmq-30" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0335" y="11" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Dodaj zadatak" vertex="1">
+          <mxGeometry height="60" width="170" x="300" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-28" edge="1" parent="1" source="NuFMTQMUKBs4scs3vZmq-10" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=open;endFill=0;" target="NuFMTQMUKBs4scs3vZmq-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-29" connectable="0" parent="NuFMTQMUKBs4scs3vZmq-28" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0685" y="7" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Izmeni zadatak" vertex="1">
+          <mxGeometry height="60" width="170" x="300" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-11" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Obriši zadatak" vertex="1">
+          <mxGeometry height="60" width="170" x="300" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-12" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Dodaj komentar na zadatak" vertex="1">
+          <mxGeometry height="60" width="180" x="300" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Uvezi zadatke iz JSON fajla" vertex="1">
+          <mxGeometry height="60" width="180" x="300" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-14" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Upravljaj izvođačima" vertex="1">
+          <mxGeometry height="60" width="170" x="300" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-32" edge="1" parent="1" source="NuFMTQMUKBs4scs3vZmq-15" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=open;endFill=0;" target="NuFMTQMUKBs4scs3vZmq-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-33" connectable="0" parent="NuFMTQMUKBs4scs3vZmq-32" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0489" y="-8" as="geometry">
+            <mxPoint y="-3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-15" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Izvezi zadatke (JSON-XML)" vertex="1">
+          <mxGeometry height="60" width="190" x="690" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-34" edge="1" parent="1" source="NuFMTQMUKBs4scs3vZmq-16" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=open;endFill=0;" target="NuFMTQMUKBs4scs3vZmq-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-35" connectable="0" parent="NuFMTQMUKBs4scs3vZmq-34" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0638" y="-11" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-16" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Generiši PDF izveštaj" vertex="1">
+          <mxGeometry height="60" width="170" x="690" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-17" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Proveri podatke zadatka" vertex="1">
+          <mxGeometry height="60" width="170" x="690" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="NuFMTQMUKBs4scs3vZmq-18" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Upravljaj lokacijama" vertex="1">
+          <mxGeometry height="60" width="170" x="300" y="810" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
