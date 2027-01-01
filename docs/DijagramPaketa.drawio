@@ -1,0 +1,76 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="bqxzEH6KcU2dK2msbpQN">
+    <mxGraphModel dx="1430" dy="719" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="VKUCWQ9NgoW4n2l5jEFj-5" edge="1" parent="1" source="VKUCWQ9NgoW4n2l5jEFj-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;dashPattern=8 8;endArrow=open;endFill=0;" target="VKUCWQ9NgoW4n2l5jEFj-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VKUCWQ9NgoW4n2l5jEFj-2" parent="1" style="shape=folder;fontStyle=1;spacingTop=7;tabWidth=40;tabHeight=14;tabPosition=left;whiteSpace=wrap;align=left;spacingBottom=19;fontSize=14;html=1;spacingLeft=5;" value="Views&lt;br&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;LoginWindow&lt;br&gt;MainWindow&lt;/span&gt;" vertex="1">
+          <mxGeometry height="110" width="200" x="425" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="VKUCWQ9NgoW4n2l5jEFj-10" edge="1" parent="1" source="VKUCWQ9NgoW4n2l5jEFj-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;dashPattern=8 8;endArrow=open;endFill=0;" target="VKUCWQ9NgoW4n2l5jEFj-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VKUCWQ9NgoW4n2l5jEFj-13" edge="1" parent="1" source="VKUCWQ9NgoW4n2l5jEFj-3" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;dashed=1;dashPattern=8 8;" target="VKUCWQ9NgoW4n2l5jEFj-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VKUCWQ9NgoW4n2l5jEFj-17" edge="1" parent="1" source="VKUCWQ9NgoW4n2l5jEFj-3" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;dashed=1;dashPattern=8 8;" target="VKUCWQ9NgoW4n2l5jEFj-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VKUCWQ9NgoW4n2l5jEFj-3" parent="1" style="shape=folder;fontStyle=1;spacingTop=15;tabWidth=40;tabHeight=14;tabPosition=left;whiteSpace=wrap;align=left;spacingBottom=0;fontSize=14;html=1;spacingLeft=5;" value="ViewModels&lt;br&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;BaseViewModel&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;RelayCommand&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;LoginViewModel&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;MainViewModel&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;ZadaciViewModel&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;MojiZadaciViewModel&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;IzvodjaciViewModel&lt;/span&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;LokacijeViewModel&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="180" width="250" x="400" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="VKUCWQ9NgoW4n2l5jEFj-7" edge="1" parent="1" source="VKUCWQ9NgoW4n2l5jEFj-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;dashPattern=8 8;endArrow=open;endFill=0;" target="VKUCWQ9NgoW4n2l5jEFj-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VKUCWQ9NgoW4n2l5jEFj-18" edge="1" parent="1" source="VKUCWQ9NgoW4n2l5jEFj-4" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;dashed=1;dashPattern=8 8;" target="VKUCWQ9NgoW4n2l5jEFj-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VKUCWQ9NgoW4n2l5jEFj-4" parent="1" style="shape=folder;fontStyle=1;spacingTop=0;tabWidth=40;tabHeight=14;tabPosition=left;whiteSpace=wrap;align=left;spacingBottom=0;fontSize=14;html=1;spacingLeft=5;" value="HausMajstorDesktop.Tests&lt;br&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;ZadatakTests&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;LoginViewModelTests&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;IzvozTests&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="250" x="766" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="VKUCWQ9NgoW4n2l5jEFj-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="525" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="VKUCWQ9NgoW4n2l5jEFj-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="678" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="VKUCWQ9NgoW4n2l5jEFj-16" edge="1" parent="1" source="VKUCWQ9NgoW4n2l5jEFj-9" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;dashPattern=8 8;endArrow=open;endFill=0;" target="VKUCWQ9NgoW4n2l5jEFj-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VKUCWQ9NgoW4n2l5jEFj-9" parent="1" style="shape=folder;fontStyle=1;spacingTop=7;tabWidth=40;tabHeight=14;tabPosition=left;whiteSpace=wrap;align=left;spacingBottom=19;fontSize=14;html=1;spacingLeft=5;" value="Data&lt;br&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;HausMajstorContext&lt;/span&gt;" vertex="1">
+          <mxGeometry height="110" width="200" x="60" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="VKUCWQ9NgoW4n2l5jEFj-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="300" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="VKUCWQ9NgoW4n2l5jEFj-15" edge="1" parent="1" source="VKUCWQ9NgoW4n2l5jEFj-12" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;dashed=1;dashPattern=8 8;" target="VKUCWQ9NgoW4n2l5jEFj-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VKUCWQ9NgoW4n2l5jEFj-12" parent="1" style="shape=folder;fontStyle=1;spacingTop=4;tabWidth=40;tabHeight=14;tabPosition=left;whiteSpace=wrap;align=left;spacingBottom=0;fontSize=14;html=1;spacingLeft=5;" value="Services&lt;br&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Sesija&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;IIzvozStrategija&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;JsonIzvoz&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;XmlIzvoz&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;JsonUvoz&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;PdfIzvestaj&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;LozinkaHelper&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="250" x="595" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="VKUCWQ9NgoW4n2l5jEFj-14" parent="1" style="shape=folder;fontStyle=1;spacingTop=7;tabWidth=40;tabHeight=14;tabPosition=left;whiteSpace=wrap;align=left;spacingBottom=0;fontSize=14;html=1;spacingLeft=5;" value="Models&lt;br&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Uloga&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Korisnik&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Lokacija&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Izvodjac&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Zadatak&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Komentar&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Status&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Prioritet&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="190" width="150" x="255" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="VKUCWQ9NgoW4n2l5jEFj-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="160" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="VKUCWQ9NgoW4n2l5jEFj-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="370" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="VKUCWQ9NgoW4n2l5jEFj-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="470" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="VKUCWQ9NgoW4n2l5jEFj-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="618" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="VKUCWQ9NgoW4n2l5jEFj-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="750" y="440" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
