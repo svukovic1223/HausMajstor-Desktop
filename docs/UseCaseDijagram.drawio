@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="IZElrrGS2ORHDaB7M-zB">
-    <mxGraphModel dx="1075" dy="795" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1200" math="0" shadow="0">
+    <mxGraphModel dx="1318" dy="974" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1200" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -116,6 +116,32 @@
         </mxCell>
         <mxCell id="NuFMTQMUKBs4scs3vZmq-18" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Upravljaj lokacijama" vertex="1">
           <mxGeometry height="60" width="170" x="300" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="m_Q0q7n49Exd61ZEKoQU-6" edge="1" parent="1" source="m_Q0q7n49Exd61ZEKoQU-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="NuFMTQMUKBs4scs3vZmq-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m_Q0q7n49Exd61ZEKoQU-7" edge="1" parent="1" source="m_Q0q7n49Exd61ZEKoQU-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="m_Q0q7n49Exd61ZEKoQU-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m_Q0q7n49Exd61ZEKoQU-8" edge="1" parent="1" source="m_Q0q7n49Exd61ZEKoQU-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="m_Q0q7n49Exd61ZEKoQU-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m_Q0q7n49Exd61ZEKoQU-9" edge="1" parent="1" source="m_Q0q7n49Exd61ZEKoQU-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="NuFMTQMUKBs4scs3vZmq-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1035" y="70" />
+              <mxPoint x="385" y="70" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_Q0q7n49Exd61ZEKoQU-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="HausMajstor" vertex="1">
+          <mxGeometry height="60" width="30" x="1020" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="m_Q0q7n49Exd61ZEKoQU-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Pregledaj dodeljene zadatke" vertex="1">
+          <mxGeometry height="60" width="210" x="680" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="m_Q0q7n49Exd61ZEKoQU-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Promeni status zadatka" vertex="1">
+          <mxGeometry height="60" width="210" x="680" y="820" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
